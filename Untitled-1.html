@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        image {
+            width: 100%;
+            height: auto;
+        }
+        table {
+            border-collapse: collapse;
+            width: 50%;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to My Website</h1>
+    <p>This is a basic website built using only HTML.</p>
+    
+    <img src="maryam.jpg" alt="Desk Image">
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <h2>Home</h2>
+        <p>This is the home section. You can add your content here.</p>
+    </section>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>This is the about section. You can share information about yourself or your project here.</p>
+
+        <h3>Skills Overview</h3>
+        <table>
+            <tr>
+                <th>Skill</th>
+                <th>Proficiency</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Advanced</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Intermediate</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Basic</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Feel free to send me a message through the form below:</p>
+        <form action="#" method="post">
+            <label for="name">Your Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            
+            <label for="email">Your Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="gender">Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male" required> Male <br> 
+            <input type="radio" id="female" name="gender" value="female"required > Female<br><br> 
+            
+            <label for="country">Select Your Country:</label><br>
+            <select id="country" name="country" required>
+                <option value="select" >Select Your Country </option>
+                
+   <option value="USA">USA</option>
+   <option value="UK">UK</option>
+   <option value="CANADA" required selected >CANADA</option>
+   <option value=" AUSTRALIA">AUSTRALIA</option>
+   <option value="INDIA">INDIA</option>
+   <option value="FRANCE">FRANCE</option>
+   <option value="GERMANY">GERMANY</option>
+
+            </select><br><br>
+                
+            
+            <label for="language">Languages you speak:</label><br>
+            <input type="checkbox" id="english" name="language" value="english"> English <br>
+            <input type="checkbox" id="spanish" name="language" value="spanish"> Spanish <br>
+            <input type="checkbox" id="french" name="language" value="french"> French<br><br>
+            
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+            
+            <button  type="submit">Send Message</button>
+        </form>
+    </section>
